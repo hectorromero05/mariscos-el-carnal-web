@@ -1,0 +1,165 @@
+{
+  "nombre": "Mariscos El Carnal",
+  "telefono": "+523335045132",
+  "whatsapp": "+523335045132",
+  "google_maps": "https://www.google.com/maps/place/Mariscos+El+Carnal/@20.6587287,-103.5379493,12z/data=!4m6!3m5!1s0x8428aea9c5afbdb9:0x33b3578fb19418f6!8m2!3d20.6593151!4d-103.4433899!16s%2Fg%2F1vbnpqw9?authuser=0&entry=ttu&g_ep=EgoyMDI2MDYyOS4wIKXMDSoASAFQAw%3D%3D",
+  "direccion": "Av Guadalupe 6500, Parque Guadalupe, Exitmex, 45037 Zapopan, Jal.",
+  "horario": "Horario de atención",
+  "rating": "4.3",
+  "resenas": "750",
+  "nicho": "Google Maps URL",
+  "categoria": "Marisquería",
+  "sitio_web": "nan",
+  "tiene_web": "no",
+  "colores_sugeridos": [
+    "#006D77",
+    "#00A6A6",
+    "#F8F1E7",
+    "#E76F51"
+  ],
+  "estilo_sugerido": "fresco/costero por referencias a comida marina o color azul",
+  "visual_profile": {
+    "concepto_visual": "marisquería fresca y familiar con referencias costeras y platillos del mar",
+    "colores": [
+      "#006D77",
+      "#00A6A6",
+      "#F8F1E7",
+      "#E76F51"
+    ],
+    "tipografia_sugerida": "sans redondeada o editorial fresca + acentos bold",
+    "ambiente": "fresco/costero por referencias a comida marina o color azul",
+    "layout": "coastal seafood",
+    "tono": "fresco, familiar y apetitoso; hablar de mariscos solo si el nicho/categoría lo indica",
+    "diferenciadores": [
+      "Mariscos El Carnal",
+      "Marisquería",
+      "referencias marinas o costeras"
+    ],
+    "evitar": [
+      "Una pausa francesa, elegante y cercana",
+      "Experiencia cálida y memorable",
+      "Restaurante premium",
+      "experiencia gastronómica única",
+      "sabores inolvidables",
+      "calidad y tradición",
+      "misma estructura visual de la plantilla",
+      "mismo hero reutilizado",
+      "misma tipografía en todas las demos",
+      "misma paleta para todos los restaurantes",
+      "textos genéricos no basados en datos reales"
+    ]
+  },
+  "analisis_visual_detallado": {
+    "tipo_negocio": "Mariscos",
+    "concepto_visual": "marisquería fresca y familiar con referencias costeras y platillos del mar",
+    "colores": [
+      "#006D77",
+      "#00A6A6",
+      "#F8F1E7",
+      "#E76F51"
+    ],
+    "tipografia_sugerida": "sans redondeada o editorial fresca + acentos bold",
+    "ambiente": "fresco/costero por referencias a comida marina o color azul",
+    "estilo_visual": "fresco/costero por referencias a comida marina o color azul",
+    "layout": "coastal seafood",
+    "layouts_disponibles": [
+      "split hero",
+      "full background hero",
+      "editorial menu",
+      "cards grid",
+      "dark neon bar",
+      "rustic parrilla",
+      "coastal seafood",
+      "minimalist cafe",
+      "street food energetic"
+    ],
+    "tono": "fresco, familiar y apetitoso; hablar de mariscos solo si el nicho/categoría lo indica",
+    "secciones_recomendadas": [
+      "Hero costero",
+      "Especialidades del mar",
+      "Menú popular",
+      "Galería",
+      "Cómo llegar",
+      "Reseñas"
+    ],
+    "palabras_clave_marca": [
+      "fresco",
+      "mar",
+      "familia",
+      "ceviche",
+      "camarón",
+      "Mariscos El Carnal",
+      "Marisquería",
+      "referencias marinas o costeras"
+    ],
+    "diferenciadores": [
+      "Mariscos El Carnal",
+      "Marisquería",
+      "referencias marinas o costeras"
+    ],
+    "evitar": [
+      "Una pausa francesa, elegante y cercana",
+      "Experiencia cálida y memorable",
+      "Restaurante premium",
+      "experiencia gastronómica única",
+      "sabores inolvidables",
+      "calidad y tradición",
+      "misma estructura visual de la plantilla",
+      "mismo hero reutilizado",
+      "misma tipografía en todas las demos",
+      "misma paleta para todos los restaurantes",
+      "textos genéricos no basados en datos reales"
+    ]
+  },
+  "palabras_clave_seo": [
+    "Mariscos El Carnal",
+    "Google Maps URL",
+    "Google Maps URL cerca de mí",
+    "restaurante en Guadalajara",
+    "reservaciones por WhatsApp"
+  ],
+  "meta_description": "Conoce Mariscos El Carnal, Google Maps URL con ubicación, menú, reseñas y reservaciones por WhatsApp.",
+  "servicios": [
+    "Reservaciones",
+    "Pedidos por WhatsApp",
+    "Ubicación en Google Maps",
+    "Menú destacado"
+  ],
+  "botones": [
+    {
+      "texto": "Reservar por WhatsApp",
+      "tipo": "whatsapp",
+      "url": "https://wa.me/523335045132"
+    },
+    {
+      "texto": "Cómo llegar",
+      "tipo": "maps",
+      "url": "https://www.google.com/maps/place/Mariscos+El+Carnal/@20.6587287,-103.5379493,12z/data=!4m6!3m5!1s0x8428aea9c5afbdb9:0x33b3578fb19418f6!8m2!3d20.6593151!4d-103.4433899!16s%2Fg%2F1vbnpqw9?authuser=0&entry=ttu&g_ep=EgoyMDI2MDYyOS4wIKXMDSoASAFQAw%3D%3D"
+    }
+  ],
+  "redes_sociales": {
+    "instagram": "",
+    "facebook": "",
+    "tiktok": ""
+  },
+  "imagenes": {
+    "hero": "/hero.jpg",
+    "logo": "/logo.png",
+    "galeria": [
+      "/galeria1.jpg",
+      "/galeria2.jpg",
+      "/galeria3.jpg"
+    ]
+  },
+  "secciones_sugeridas": [
+    "Hero",
+    "Historia",
+    "Especialidades",
+    "Galería",
+    "Menú",
+    "Mapa",
+    "Reseñas",
+    "CTA final",
+    "Footer"
+  ]
+}
