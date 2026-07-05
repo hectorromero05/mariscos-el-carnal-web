@@ -1,0 +1,1 @@
+export default function Reviews(){return <section className="reviews"><p className="eyebrow">Reseñas</p><h2>4.3 estrellas en Google Maps</h2><div className="review-card"><strong>★★★★☆</strong><p>Más de 700 reseñas de personas que ubican a El Carnal como una marisquería casual y familiar en Zapopan.</p><span>Rating 4.3 · 750 reseñas</span></div></section>}

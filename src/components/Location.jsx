@@ -1,0 +1,2 @@
+import { ADDRESS, MAPS_EMBED, MAPS_URL } from "../data";
+export default function Location(){return <section className="location" id="ubicacion"><div><p className="eyebrow">Ubicación</p><h2>Marisquería en Av. Guadalupe</h2><p>{ADDRESS}</p><a className="btn btn-primary" href={MAPS_URL} target="_blank" rel="noreferrer">Abrir en Google Maps</a></div><iframe title="Mapa de Mariscos El Carnal" src={MAPS_EMBED} loading="lazy" referrerPolicy="no-referrer-when-downgrade" /></section>}

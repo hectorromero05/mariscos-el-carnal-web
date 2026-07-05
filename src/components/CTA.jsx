@@ -1,0 +1,2 @@
+import { MAPS_URL, WHATSAPP_URL } from "../data";
+export default function CTA(){return <section className="cta"><h2>¿Antojo de mariscos? El Carnal te espera.</h2><p>Opciones para chicos, grandes y antojos dulces. Escríbenos o lánzate a Av. Guadalupe.</p><div className="button-row center"><a className="btn btn-blue" href={WHATSAPP_URL} target="_blank" rel="noreferrer">Escribir por WhatsApp</a><a className="btn btn-light" href={MAPS_URL} target="_blank" rel="noreferrer">Cómo llegar</a><a className="btn btn-primary" href="#menu">Ver menú</a></div></section>}
