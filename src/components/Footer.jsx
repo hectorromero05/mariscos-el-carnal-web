@@ -1,0 +1,2 @@
+import { ADDRESS, MAPS_URL, PHONE_DISPLAY, WHATSAPP_URL } from "../data";
+export default function Footer(){return <footer><h3>Mariscos El Carnal</h3><p>Teléfono y WhatsApp: <a href={WHATSAPP_URL} target="_blank" rel="noreferrer">{PHONE_DISPLAY}</a></p><p>{ADDRESS}</p><p><a href={MAPS_URL} target="_blank" rel="noreferrer">Google Maps</a> · <a href={WHATSAPP_URL} target="_blank" rel="noreferrer">WhatsApp</a></p><small>Menú sujeto a disponibilidad.</small></footer>}
